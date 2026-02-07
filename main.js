@@ -1,0 +1,1 @@
+document.getElementById(ramin).style.Color ="#500a0a";
